@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Test Runner</title>
+  <style>
+    body { font-family: monospace; padding: 24px; }
+    ul { list-style: none; padding: 0; }
+    li { padding: 4px 0; }
+  </style>
+</head>
+<body>
+  <h1>Test Runner</h1>
+  <ul id="results"></ul>
+
+  <script src="../js/dom.js"></script>
+  <script src="../js/storage.js"></script>
+  <script src="../js/sentences.js"></script>
+
+  <script src="test-utils.js"></script>
+  <script src="storage.test.js"></script>
+  <script src="sentences.test.js"></script>
+
+  <script>
+    runTests('results');
+  </script>
+</body>
+</html>
