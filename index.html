@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lang App — 홈</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>오늘의 학습</h1>
+
+    <div class="lang-tabs">
+      <button class="lang-tab active" data-lang="en">English</button>
+      <button class="lang-tab" data-lang="ja">日本語</button>
+    </div>
+
+    <section class="stats" id="stats"></section>
+
+    <nav class="actions">
+      <a class="btn primary" id="link-study">오늘 학습하기</a>
+      <a class="btn" id="link-test">복습 테스트</a>
+      <a class="btn ghost" id="link-review">틀린 문장 모아보기</a>
+    </nav>
+
+    <div id="warnings"></div>
+  </main>
+
+  <script src="js/dom.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/sentences.js"></script>
+  <script src="js/tts.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

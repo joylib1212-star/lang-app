@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lang App — 학습</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="card study-card" id="study-card">
+    <header class="study-header">
+      <span id="counter">0 / 10</span>
+      <span class="speed-control">
+        <button class="speed-btn" data-rate="0.75">0.75x</button>
+        <button class="speed-btn active" data-rate="1.0">1.0x</button>
+        <button class="speed-btn" data-rate="1.25">1.25x</button>
+      </span>
+      <button id="autoplay-toggle" class="ghost-btn">▶ 자동재생</button>
+    </header>
+
+    <div class="progress"><div class="progress-bar" id="progress-bar"></div></div>
+
+    <section class="sentence-area">
+      <p class="sentence-text" id="sentence-text">―</p>
+      <p class="sentence-reading" id="sentence-reading"></p>
+      <p class="sentence-ko" id="sentence-ko">―</p>
+    </section>
+
+    <footer class="study-controls">
+      <button id="replay-btn" class="btn">⟲ 다시 듣기</button>
+      <button id="next-btn" class="btn primary">다음 ▶</button>
+    </footer>
+
+    <a href="index.html" class="back-link">← 홈으로</a>
+  </main>
+
+  <script src="js/dom.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/sentences.js"></script>
+  <script src="js/tts.js"></script>
+  <script src="js/study.js"></script>
+</body>
+</html>

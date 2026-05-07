@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lang App — 테스트</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="card test-card">
+    <div id="setup-view">
+      <h2>테스트 범위</h2>
+      <div class="lang-tabs">
+        <button class="lang-tab active" data-lang="en">English</button>
+        <button class="lang-tab" data-lang="ja">日本語</button>
+      </div>
+      <div class="range-options">
+        <button class="btn" data-range="today">오늘 학습한 10문장</button>
+        <button class="btn" data-range="week">최근 일주일</button>
+        <button class="btn" data-range="wrong">틀렸던 문장만</button>
+        <button class="btn" data-range="all">전체</button>
+      </div>
+    </div>
+
+    <div id="quiz-view" hidden>
+      <header class="study-header">
+        <span id="t-counter">0 / 0</span>
+      </header>
+      <div class="progress"><div class="progress-bar" id="t-progress-bar"></div></div>
+      <p class="prompt-ko" id="prompt-ko"></p>
+      <textarea id="answer-input" rows="3" placeholder="여기에 입력..."></textarea>
+      <button id="submit-btn" class="btn primary">제출</button>
+
+      <div id="reveal" hidden>
+        <div class="reveal-row"><span class="label">내 답</span><span id="my-answer"></span></div>
+        <div class="reveal-row"><span class="label">모범답</span><span id="model-answer"></span></div>
+        <button id="play-model" class="ghost-btn">🔊 발음 듣기</button>
+        <div class="grade-buttons">
+          <button class="btn grade-x" data-grade="x">✗ 틀림</button>
+          <button class="btn grade-mid" data-grade="mid">△ 거의</button>
+          <button class="btn grade-o" data-grade="o">✓ 맞음</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="result-view" hidden>
+      <h2>테스트 결과</h2>
+      <p id="result-score"></p>
+      <a id="result-review" class="btn">틀린 문장 다시 보기</a>
+      <a href="index.html" class="btn ghost">홈으로</a>
+    </div>
+
+    <a href="index.html" class="back-link">← 홈으로</a>
+  </main>
+
+  <script src="js/dom.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/sentences.js"></script>
+  <script src="js/tts.js"></script>
+  <script src="js/test.js"></script>
+</body>
+</html>
