@@ -21,7 +21,12 @@ body {
   display: flex;
   align-items: flex-start;
   justify-content: center;
-  padding: 24px 16px;
+  /* iPhone 노치/홈 인디케이터 회피 */
+  padding-top: max(24px, env(safe-area-inset-top));
+  padding-right: max(16px, env(safe-area-inset-right));
+  padding-bottom: max(24px, env(safe-area-inset-bottom));
+  padding-left: max(16px, env(safe-area-inset-left));
+  -webkit-text-size-adjust: 100%;
 }
 
 .card {
@@ -116,12 +121,13 @@ h1, h2 { margin: 0 0 16px; font-weight: 700; }
 .range-options { display: flex; flex-direction: column; gap: 8px; margin-top: 16px; }
 
 .prompt-ko { font-size: 18px; font-weight: 600; margin: 16px 0; }
-textarea {
+textarea, input {
   width: 100%;
   border: 1px solid var(--border);
   border-radius: 10px;
   padding: 12px;
-  font-size: 14px;
+  /* iOS Safari 자동 확대 방지: 16px 이상 필수 */
+  font-size: 16px;
   font-family: inherit;
   resize: vertical;
 }
@@ -167,3 +173,12 @@ textarea {
 }
 
 .complete-msg { text-align: center; padding: 24px 0; font-size: 18px; font-weight: 600; }
+
+/* 모바일: 좁은 화면에서 글자/패딩 살짝 키움 */
+@media (max-width: 480px) {
+  .card { padding: 24px 18px; }
+  .sentence-text { font-size: 22px; }
+  .prompt-ko { font-size: 20px; }
+  .btn { padding: 14px 18px; font-size: 15px; }
+  .lang-tab { padding: 12px; font-size: 15px; }
+}
