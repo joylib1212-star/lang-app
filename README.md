@@ -1,9 +1,29 @@
 # Lang App — 비즈니스 영어/일본어 학습
 
 매일 10문장 쇼도잉(따라말하기) 학습 + 한국어 → 영어/일본어 번역 셀프 테스트.
-빌드 도구 없는 vanilla HTML/CSS/JS, 데이터는 정적 JSON, 진도는 LocalStorage.
+빌드 도구 없는 vanilla HTML/CSS/JS, PWA(오프라인+홈 화면 설치 지원), 데이터는 정적 JSON, 진도는 LocalStorage.
 
-## 실행
+## 🌐 라이브 URL
+
+**https://joylib1212-star.github.io/lang-app/**
+
+## 📱 핸드폰에 앱처럼 설치하기
+
+### iOS (Safari)
+1. 위 URL을 Safari로 엽니다 (Chrome 아님 — iOS는 Safari만 PWA 설치 가능).
+2. 하단 공유 버튼 (□↑) 탭 → "홈 화면에 추가" 선택.
+3. 이름 확인 후 "추가" → 홈 화면에 아이콘 생성.
+4. 아이콘 탭 시 브라우저 UI 없이 전체 화면으로 실행.
+
+### Android (Chrome)
+1. 위 URL을 Chrome으로 엽니다.
+2. 주소창 옆 메뉴 (⋮) → "앱 설치" 또는 자동으로 뜨는 설치 배너 탭.
+3. 홈 화면에 아이콘 생성.
+
+### 데스크톱 (Chrome / Edge)
+주소창 우측 설치 아이콘 (⊕) 클릭 → 별도 창으로 실행.
+
+## 🛠 로컬 실행 (개발용)
 
 프로젝트 루트에서:
 
@@ -15,6 +35,13 @@ python3 -m http.server 8080
 
 > Web Speech API(TTS)를 사용하므로 Chrome 또는 Edge 권장. 일본어 음성은
 > OS에 일본어 voice가 설치되어 있어야 합니다.
+
+## 📦 PWA 기능
+
+- **홈 화면 설치**: iOS/Android/데스크톱 모두 지원
+- **오프라인 동작**: 첫 방문 후 모든 정적 파일이 캐시되어 비행기 모드에서도 학습 가능 (TTS만 인터넷 필요)
+- **standalone 모드**: 브라우저 UI 없이 전체 화면
+- **safe-area 대응**: iPhone 노치/홈 인디케이터 회피
 
 ## 구성
 
@@ -39,6 +66,10 @@ language-app/
 ├── data/
 │   ├── sentences-en.json   # 비즈니스 영어 500문장
 │   └── sentences-ja.json   # 비즈니스 일본어 500문장 (히라가나 reading 포함)
+│
+├── icons/                  # PWA 아이콘 (192/512/180)
+├── manifest.json           # PWA 매니페스트
+├── sw.js                   # Service Worker (오프라인 캐싱)
 │
 └── tests/
     ├── runner.html         # 브라우저에서 직접 열어 실행
