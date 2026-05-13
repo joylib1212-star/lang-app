@@ -1,0 +1,3002 @@
+[
+  {
+    "id": "en-0001",
+    "text": "Thanks for joining today, let's get started.",
+    "ko": "오늘 참석해 주셔서 감사합니다. 시작하겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0002",
+    "text": "Can everyone hear me okay?",
+    "ko": "다들 제 목소리 잘 들리시나요?",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0003",
+    "text": "Let's wait a couple of minutes for the others.",
+    "ko": "다른 분들 들어오실 때까지 잠시만 기다리겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0004",
+    "text": "Could you please mute your mic when not speaking?",
+    "ko": "말씀하지 않으실 때는 마이크를 음소거해 주시겠어요?",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0005",
+    "text": "I'll be sharing my screen in just a moment.",
+    "ko": "잠시 후에 화면을 공유하겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0006",
+    "text": "Just a heads up, I have a hard stop at three.",
+    "ko": "참고로 저는 3시에 무조건 나가야 합니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0007",
+    "text": "Let me quickly do a roll call before we begin.",
+    "ko": "시작하기 전에 참석자 확인을 빠르게 하겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0008",
+    "text": "Sorry I'm late, please go ahead without me.",
+    "ko": "늦어서 죄송합니다. 저 신경 쓰지 마시고 계속 진행해 주세요.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0009",
+    "text": "Has anyone not received the meeting invite?",
+    "ko": "회의 초대를 못 받으신 분 계신가요?",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0010",
+    "text": "Let's reschedule since the key stakeholders aren't here.",
+    "ko": "핵심 관계자들이 안 계시니 일정을 다시 잡는 게 좋겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0011",
+    "text": "Today we have three items on the agenda.",
+    "ko": "오늘 의제는 총 세 가지입니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0012",
+    "text": "I'll send the agenda over chat for reference.",
+    "ko": "참고하실 수 있도록 채팅으로 의제를 보내드리겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0013",
+    "text": "Let's keep this meeting to thirty minutes if possible.",
+    "ko": "가능하면 회의를 30분 안에 마치도록 하겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0014",
+    "text": "The main goal today is to finalize the Q3 plan.",
+    "ko": "오늘의 주된 목표는 3분기 계획을 확정하는 것입니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0015",
+    "text": "Let's move on to the next item.",
+    "ko": "다음 안건으로 넘어가겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0016",
+    "text": "We'll circle back to that point later if time allows.",
+    "ko": "시간이 되면 그 부분은 나중에 다시 다루겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0017",
+    "text": "Let's park that issue and stay on track.",
+    "ko": "그 이슈는 잠시 보류하고 본 주제에 집중하겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0018",
+    "text": "Before we dive in, any quick announcements?",
+    "ko": "본론 들어가기 전에 간단히 공지하실 분 계신가요?",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0019",
+    "text": "Let's spend about ten minutes on each topic.",
+    "ko": "각 주제당 10분 정도 할애하겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0020",
+    "text": "We're running a bit behind, let's pick up the pace.",
+    "ko": "시간이 좀 밀리고 있으니 좀 더 속도를 내겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0021",
+    "text": "Sumin, would you like to walk us through the numbers?",
+    "ko": "수민님, 수치 부분 설명해 주시겠어요?",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0022",
+    "text": "I'll hand it over to Daniel for the next section.",
+    "ko": "다음 부분은 다니엘님께 넘기겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0023",
+    "text": "Sorry to interrupt, but I have a quick question.",
+    "ko": "끼어들어서 죄송한데, 짧은 질문 하나 있습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0024",
+    "text": "Go ahead, you had your hand up first.",
+    "ko": "먼저 손 드셨으니 말씀하세요.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0025",
+    "text": "Let me finish my point and then I'll take questions.",
+    "ko": "이 부분만 마저 말씀드리고 질문 받겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0026",
+    "text": "I'd like to add something here if I may.",
+    "ko": "괜찮으시다면 여기에 한 가지 덧붙이고 싶습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0027",
+    "text": "Please feel free to jump in at any point.",
+    "ko": "언제든지 편하게 말씀해 주세요.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0028",
+    "text": "Anyone else want to weigh in on this?",
+    "ko": "이 부분에 대해 의견 주실 분 또 계신가요?",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0029",
+    "text": "Let's hear from the engineering team first.",
+    "ko": "엔지니어링 팀 의견부터 들어보겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0030",
+    "text": "Sorry, I think you're on mute.",
+    "ko": "죄송한데 마이크가 음소거 되어 있는 것 같아요.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0031",
+    "text": "From my perspective, this approach makes the most sense.",
+    "ko": "제 관점에서는 이 방식이 가장 합리적이라고 봅니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0032",
+    "text": "I think we should prioritize speed over polish here.",
+    "ko": "이 건은 완성도보다 속도를 우선해야 한다고 생각합니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0033",
+    "text": "I see your point, but I have some concerns.",
+    "ko": "말씀하신 취지는 알겠지만 몇 가지 우려가 있습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0034",
+    "text": "I respectfully disagree with that conclusion.",
+    "ko": "그 결론에는 정중하게 반대 의견을 드립니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0035",
+    "text": "That's a fair point, I hadn't thought of it that way.",
+    "ko": "일리 있는 말씀이네요. 그런 식으로는 생각 못 했습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0036",
+    "text": "I'm fully on board with that direction.",
+    "ko": "그 방향에 전적으로 동의합니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0037",
+    "text": "Let's play devil's advocate for a second.",
+    "ko": "잠깐 반대 입장에서 한번 짚어보겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0038",
+    "text": "I can see both sides of the argument.",
+    "ko": "양쪽 입장 모두 이해가 됩니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0039",
+    "text": "Honestly, I'm a bit on the fence about this.",
+    "ko": "솔직히 이 건은 좀 애매하다는 입장입니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0040",
+    "text": "I'd push back a little on that assumption.",
+    "ko": "그 전제에는 살짝 이의를 제기하고 싶습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0041",
+    "text": "Let's not get bogged down in the details just yet.",
+    "ko": "아직 세부 사항에 너무 매몰되지는 맙시다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0042",
+    "text": "I think we're overcomplicating this.",
+    "ko": "지금 너무 복잡하게 생각하고 있는 것 같습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0043",
+    "text": "That aligns with what the data is showing us.",
+    "ko": "그건 저희 데이터가 보여주는 결과와도 일치합니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0044",
+    "text": "I have a slightly different take on this.",
+    "ko": "저는 이 건에 대해 조금 다른 의견입니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0045",
+    "text": "Could we explore a middle-ground option?",
+    "ko": "절충안을 한번 검토해 볼 수 있을까요?",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0046",
+    "text": "Could you elaborate on that a bit more?",
+    "ko": "조금 더 자세히 설명해 주실 수 있을까요?",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0047",
+    "text": "Sorry, could you repeat that one more time?",
+    "ko": "죄송한데 한 번만 더 말씀해 주시겠어요?",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0048",
+    "text": "Just to make sure I understand correctly...",
+    "ko": "제가 제대로 이해했는지 확인차 여쭙는데요...",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0049",
+    "text": "Could you give us a concrete example?",
+    "ko": "구체적인 예시를 하나 들어주실 수 있을까요?",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0050",
+    "text": "What do you mean by 'scalable' in this context?",
+    "ko": "여기서 말씀하시는 '확장 가능'이란 정확히 어떤 의미인가요?",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0051",
+    "text": "Could you walk me through that part again?",
+    "ko": "그 부분 다시 한번 짚어 주실 수 있을까요?",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0052",
+    "text": "I'm not quite following, could you clarify?",
+    "ko": "잘 따라가지 못했는데, 좀 명확히 해주시겠어요?",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0053",
+    "text": "What's the rationale behind that decision?",
+    "ko": "그 결정의 근거가 무엇인가요?",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0054",
+    "text": "Do you have any data to back that up?",
+    "ko": "그걸 뒷받침할 데이터가 있을까요?",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0055",
+    "text": "How does this impact the existing roadmap?",
+    "ko": "이게 기존 로드맵에 어떤 영향을 미칠까요?",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0056",
+    "text": "Are there any blockers we should be aware of?",
+    "ko": "저희가 알아둬야 할 블로커가 있을까요?",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0057",
+    "text": "What's the worst-case scenario if we go this route?",
+    "ko": "이 방향으로 갔을 때 최악의 시나리오는 무엇인가요?",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0058",
+    "text": "Can you share that document with the group?",
+    "ko": "그 문서를 참석자분들께 공유해 주실 수 있을까요?",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0059",
+    "text": "Just to play back what I heard...",
+    "ko": "제가 들은 내용을 한번 정리해 보면...",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0060",
+    "text": "Could we get a second opinion on this?",
+    "ko": "이 건에 대해 다른 의견도 들어볼 수 있을까요?",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0061",
+    "text": "Let's lock that in as our final decision.",
+    "ko": "그걸 최종 결정으로 확정하겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0062",
+    "text": "I'll take the lead on the client follow-up.",
+    "ko": "고객사 후속 대응은 제가 맡겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0063",
+    "text": "Who can own this action item?",
+    "ko": "이 액션 아이템은 누가 맡으실 수 있을까요?",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0064",
+    "text": "Let's set a deadline of next Friday for this.",
+    "ko": "이건 다음 주 금요일까지로 마감을 정하겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0065",
+    "text": "I'll circle back with the marketing team offline.",
+    "ko": "마케팅 팀과는 회의 외에 따로 다시 논의하겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0066",
+    "text": "Let's table this until we have more data.",
+    "ko": "데이터가 더 모일 때까지 이 건은 일단 보류합시다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0067",
+    "text": "I'll send a follow-up email with the next steps.",
+    "ko": "후속 단계를 정리해서 이메일로 보내드리겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0068",
+    "text": "Let's sync again next week to check progress.",
+    "ko": "진행 상황 점검 차원에서 다음 주에 다시 모이겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0069",
+    "text": "Can we agree to revisit this in two weeks?",
+    "ko": "2주 뒤에 이 건을 다시 논의하는 걸로 합의할 수 있을까요?",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0070",
+    "text": "I'll need approval from leadership before we proceed.",
+    "ko": "진행하기 전에 경영진 승인이 필요할 것 같습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0071",
+    "text": "Let's put a pin in that and revisit next time.",
+    "ko": "그 부분은 일단 표시해 두고 다음에 다시 다루겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0072",
+    "text": "Can you take the meeting minutes today?",
+    "ko": "오늘 회의록은 좀 작성해 주실 수 있을까요?",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0073",
+    "text": "Let's assign clear owners before we wrap up.",
+    "ko": "마무리 전에 담당자를 명확히 지정하고 가겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0074",
+    "text": "I'll loop in legal to double-check the terms.",
+    "ko": "조건 검토를 위해 법무팀도 참여시키겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0075",
+    "text": "Let's make a call by end of day tomorrow.",
+    "ko": "내일 업무 종료까지는 결정을 내리겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0076",
+    "text": "I'll need a day or two to look into it.",
+    "ko": "확인하는 데 하루 이틀 정도 필요할 것 같습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0077",
+    "text": "Let's go with option B and move forward.",
+    "ko": "B안으로 가는 걸로 하고 진행하겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0078",
+    "text": "Let me quickly recap what we agreed on today.",
+    "ko": "오늘 합의한 내용을 빠르게 정리하겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0079",
+    "text": "Any final thoughts before we wrap up?",
+    "ko": "마무리 전에 마지막으로 하실 말씀 있으신가요?",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0080",
+    "text": "Thanks everyone for the productive discussion.",
+    "ko": "유익한 논의에 참여해 주셔서 모두 감사합니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0081",
+    "text": "I'll share the recording and notes after the call.",
+    "ko": "회의 후에 녹화본과 노트를 공유드리겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0082",
+    "text": "Let's wrap up here in the interest of time.",
+    "ko": "시간 관계상 여기서 마무리하겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0083",
+    "text": "Quick recap: three action items, two open questions.",
+    "ko": "정리하면 액션 아이템 3개, 미해결 이슈 2개입니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0084",
+    "text": "Please review the doc before our next sync.",
+    "ko": "다음 회의 전에 문서 한번 검토 부탁드립니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0085",
+    "text": "Reach out anytime if anything comes up.",
+    "ko": "이슈 생기시면 언제든 연락 주세요.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0086",
+    "text": "I'll get the calendar invite out by tonight.",
+    "ko": "오늘 저녁까지 일정 초대를 보내드리겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0087",
+    "text": "Thanks for making time on short notice.",
+    "ko": "급하게 시간 내주셔서 감사합니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0088",
+    "text": "Let's call it a day, talk soon.",
+    "ko": "오늘은 여기까지 하시죠. 곧 또 뵙겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0089",
+    "text": "Have a great rest of your day, everyone.",
+    "ko": "남은 하루도 모두 좋은 시간 되세요.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0090",
+    "text": "Just to summarize, we'll go with option A.",
+    "ko": "정리하자면 A안으로 진행하기로 했습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0091",
+    "text": "Could we push the meeting to Thursday instead?",
+    "ko": "회의를 목요일로 옮길 수 있을까요?",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0092",
+    "text": "I'll have to drop off in five minutes.",
+    "ko": "5분 뒤에 먼저 나가봐야 할 것 같습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0093",
+    "text": "Let's take a five-minute break and reconvene.",
+    "ko": "5분간 쉬고 다시 모이겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0094",
+    "text": "Could we time-box this discussion to ten minutes?",
+    "ko": "이 논의는 10분으로 제한해서 진행할 수 있을까요?",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0095",
+    "text": "I think we're going in circles on this point.",
+    "ko": "이 부분에서 계속 같은 얘기만 반복하고 있는 것 같습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0096",
+    "text": "Let's take this offline to save everyone's time.",
+    "ko": "다른 분들 시간을 위해 이건 따로 논의하겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0097",
+    "text": "Can we hold questions until the end?",
+    "ko": "질문은 마지막에 한 번에 받아도 될까요?",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0098",
+    "text": "I'll defer to your judgment on this one.",
+    "ko": "이 건은 판단을 맡기겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0099",
+    "text": "Let's not make a decision until everyone has weighed in.",
+    "ko": "모두 의견을 주시기 전까지는 결정을 내리지 맙시다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0100",
+    "text": "Sounds good, let's move forward with that plan.",
+    "ko": "좋습니다. 그 계획으로 진행하겠습니다.",
+    "category": "meeting"
+  },
+  {
+    "id": "en-0101",
+    "text": "I hope this email finds you well.",
+    "ko": "잘 지내고 계시길 바랍니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0102",
+    "text": "I hope you had a great weekend.",
+    "ko": "주말 잘 보내셨기를 바랍니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0103",
+    "text": "It was great to meet you yesterday.",
+    "ko": "어제 만나뵙게 되어 반가웠습니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0104",
+    "text": "Thank you for reaching out to us.",
+    "ko": "연락 주셔서 감사합니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0105",
+    "text": "My name is Jiwon Kim from ABC Corporation.",
+    "ko": "저는 ABC사의 김지원이라고 합니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0106",
+    "text": "I am writing to follow up on our conversation.",
+    "ko": "지난 대화 관련하여 후속 연락드립니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0107",
+    "text": "I am reaching out regarding the upcoming project.",
+    "ko": "다가오는 프로젝트 건으로 연락드립니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0108",
+    "text": "I wanted to introduce myself as your new contact.",
+    "ko": "새로운 담당자로서 인사드리고자 합니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0109",
+    "text": "I am taking over this account from John.",
+    "ko": "John으로부터 이 계정을 인계받게 되었습니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0110",
+    "text": "Allow me to briefly introduce our company.",
+    "ko": "저희 회사를 간단히 소개드리겠습니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0111",
+    "text": "I trust you are doing well.",
+    "ko": "잘 지내고 계시리라 믿습니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0112",
+    "text": "Thanks for your prompt reply.",
+    "ko": "빠른 답변 감사합니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0113",
+    "text": "It has been a while since we last spoke.",
+    "ko": "오랜만에 연락드립니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0114",
+    "text": "I am writing on behalf of our marketing team.",
+    "ko": "저희 마케팅팀을 대표하여 연락드립니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0115",
+    "text": "Could you please send me the latest report?",
+    "ko": "최신 보고서를 보내주실 수 있으실까요?",
+    "category": "email"
+  },
+  {
+    "id": "en-0116",
+    "text": "Would you mind sharing the meeting minutes?",
+    "ko": "회의록을 공유해주실 수 있을까요?",
+    "category": "email"
+  },
+  {
+    "id": "en-0117",
+    "text": "Could you provide an update on the status?",
+    "ko": "진행 상황에 대한 업데이트를 부탁드립니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0118",
+    "text": "I would appreciate it if you could review this.",
+    "ko": "이것을 검토해주시면 감사하겠습니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0119",
+    "text": "Please let me know your thoughts on this proposal.",
+    "ko": "이 제안에 대한 의견을 알려주시기 바랍니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0120",
+    "text": "Could you confirm the delivery date by tomorrow?",
+    "ko": "내일까지 배송 날짜를 확인해주실 수 있나요?",
+    "category": "email"
+  },
+  {
+    "id": "en-0121",
+    "text": "May I ask for your feedback by Friday?",
+    "ko": "금요일까지 피드백을 부탁드려도 될까요?",
+    "category": "email"
+  },
+  {
+    "id": "en-0122",
+    "text": "Please send me the invoice at your earliest convenience.",
+    "ko": "가능한 한 빨리 송장을 보내주시기 바랍니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0123",
+    "text": "Could you kindly forward this to the relevant team?",
+    "ko": "관련 팀에 전달해주실 수 있을까요?",
+    "category": "email"
+  },
+  {
+    "id": "en-0124",
+    "text": "I would like to request a quote for this service.",
+    "ko": "이 서비스에 대한 견적을 요청드리고 싶습니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0125",
+    "text": "Please advise on how to proceed.",
+    "ko": "어떻게 진행해야 할지 안내 부탁드립니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0126",
+    "text": "Could you clarify what you mean by that?",
+    "ko": "그 부분에 대해 좀 더 명확히 설명해주실 수 있나요?",
+    "category": "email"
+  },
+  {
+    "id": "en-0127",
+    "text": "I would like to confirm receipt of your email.",
+    "ko": "이메일 수신을 확인드립니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0128",
+    "text": "Just wanted to confirm that we are on track.",
+    "ko": "일정대로 진행되고 있는지 확인차 연락드립니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0129",
+    "text": "Could you please verify the figures in section three?",
+    "ko": "3장의 수치를 확인해주실 수 있을까요?",
+    "category": "email"
+  },
+  {
+    "id": "en-0130",
+    "text": "I have a quick question about the contract terms.",
+    "ko": "계약 조건에 대해 간단한 질문이 있습니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0131",
+    "text": "Could you let me know if Tuesday works for you?",
+    "ko": "화요일이 괜찮으신지 알려주시겠어요?",
+    "category": "email"
+  },
+  {
+    "id": "en-0132",
+    "text": "Please confirm whether you received the documents.",
+    "ko": "서류를 받으셨는지 확인 부탁드립니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0133",
+    "text": "I am following up on my previous email.",
+    "ko": "이전에 보낸 이메일과 관련하여 후속 연락드립니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0134",
+    "text": "Could you double check the numbers before sending?",
+    "ko": "보내시기 전에 숫자를 한 번 더 확인해주시겠어요?",
+    "category": "email"
+  },
+  {
+    "id": "en-0135",
+    "text": "Please find the attached file for your reference.",
+    "ko": "참고하실 수 있도록 첨부파일을 확인 부탁드립니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0136",
+    "text": "I have attached the proposal as discussed.",
+    "ko": "논의한 대로 제안서를 첨부했습니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0137",
+    "text": "The link to the shared folder is below.",
+    "ko": "공유 폴더 링크는 아래와 같습니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0138",
+    "text": "Please see the attached PDF for more details.",
+    "ko": "자세한 내용은 첨부된 PDF를 참고해주세요.",
+    "category": "email"
+  },
+  {
+    "id": "en-0139",
+    "text": "You can access the document via the link below.",
+    "ko": "아래 링크를 통해 문서에 접근하실 수 있습니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0140",
+    "text": "I have attached the revised version for your review.",
+    "ko": "검토하실 수 있도록 수정본을 첨부했습니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0141",
+    "text": "Let me know if you have trouble opening the file.",
+    "ko": "파일 여는 데 문제가 있으시면 알려주세요.",
+    "category": "email"
+  },
+  {
+    "id": "en-0142",
+    "text": "The presentation slides are attached to this email.",
+    "ko": "발표 자료를 이 이메일에 첨부했습니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0143",
+    "text": "Please ignore my previous attachment and use this one.",
+    "ko": "이전 첨부파일은 무시하시고 이 파일을 사용해주세요.",
+    "category": "email"
+  },
+  {
+    "id": "en-0144",
+    "text": "I will send the file in a separate email.",
+    "ko": "파일은 별도의 이메일로 보내드리겠습니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0145",
+    "text": "Please refer to page five of the attached document.",
+    "ko": "첨부된 문서의 5페이지를 참고해주세요.",
+    "category": "email"
+  },
+  {
+    "id": "en-0146",
+    "text": "The file is too large, so I used WeTransfer.",
+    "ko": "파일 용량이 커서 WeTransfer를 이용했습니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0147",
+    "text": "Could we schedule a meeting next week?",
+    "ko": "다음 주에 미팅을 잡을 수 있을까요?",
+    "category": "email"
+  },
+  {
+    "id": "en-0148",
+    "text": "Would Wednesday at 3 PM work for you?",
+    "ko": "수요일 오후 3시 괜찮으실까요?",
+    "category": "email"
+  },
+  {
+    "id": "en-0149",
+    "text": "I am available anytime on Thursday afternoon.",
+    "ko": "목요일 오후라면 언제든 가능합니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0150",
+    "text": "Let me know what time zone works best for you.",
+    "ko": "어느 시간대가 가장 편하신지 알려주세요.",
+    "category": "email"
+  },
+  {
+    "id": "en-0151",
+    "text": "Could we move our meeting to Friday instead?",
+    "ko": "미팅을 금요일로 옮겨도 괜찮을까요?",
+    "category": "email"
+  },
+  {
+    "id": "en-0152",
+    "text": "I would like to propose a call this week.",
+    "ko": "이번 주에 통화를 제안드리고 싶습니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0153",
+    "text": "Please send me a few times that work for you.",
+    "ko": "가능하신 시간대 몇 개를 알려주세요.",
+    "category": "email"
+  },
+  {
+    "id": "en-0154",
+    "text": "I will send a calendar invite shortly.",
+    "ko": "곧 캘린더 초대장을 보내드리겠습니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0155",
+    "text": "Unfortunately, I need to reschedule our meeting.",
+    "ko": "죄송하지만 미팅 일정을 변경해야 할 것 같습니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0156",
+    "text": "Can we push the meeting back by an hour?",
+    "ko": "미팅을 한 시간 뒤로 미룰 수 있을까요?",
+    "category": "email"
+  },
+  {
+    "id": "en-0157",
+    "text": "The Zoom link will be shared 30 minutes before.",
+    "ko": "Zoom 링크는 30분 전에 공유드리겠습니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0158",
+    "text": "Looking forward to our discussion tomorrow.",
+    "ko": "내일 논의를 기대하고 있습니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0159",
+    "text": "Please confirm your attendance by end of day.",
+    "ko": "오늘 내로 참석 여부를 확인해주시기 바랍니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0160",
+    "text": "Would you prefer a video call or phone call?",
+    "ko": "화상 통화와 전화 통화 중 어느 쪽이 좋으신가요?",
+    "category": "email"
+  },
+  {
+    "id": "en-0161",
+    "text": "I apologize for the delayed response.",
+    "ko": "답변이 늦어 죄송합니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0162",
+    "text": "Sorry for getting back to you so late.",
+    "ko": "이렇게 늦게 답변드려 죄송합니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0163",
+    "text": "I apologize for any inconvenience this may cause.",
+    "ko": "이로 인해 불편을 드린 점 사과드립니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0164",
+    "text": "Please accept my sincere apologies for the mistake.",
+    "ko": "실수에 대해 진심으로 사과드립니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0165",
+    "text": "Unfortunately, the shipment has been delayed.",
+    "ko": "안타깝게도 배송이 지연되었습니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0166",
+    "text": "I am sorry for the confusion in my last email.",
+    "ko": "지난 이메일에서 혼란을 드려 죄송합니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0167",
+    "text": "We regret to inform you of the schedule change.",
+    "ko": "일정 변경에 대해 알려드리게 되어 유감입니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0168",
+    "text": "I am afraid we cannot meet that deadline.",
+    "ko": "죄송하지만 그 마감일을 맞추기는 어려울 것 같습니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0169",
+    "text": "We expect a slight delay due to unforeseen issues.",
+    "ko": "예기치 못한 문제로 약간의 지연이 예상됩니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0170",
+    "text": "I apologize for the oversight on my end.",
+    "ko": "제 쪽 실수에 대해 사과드립니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0171",
+    "text": "Sorry for the back-and-forth on this.",
+    "ko": "이 건으로 여러 번 연락드려 죄송합니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0172",
+    "text": "We are working hard to resolve this issue.",
+    "ko": "이 문제를 해결하기 위해 최선을 다하고 있습니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0173",
+    "text": "Please bear with us while we sort this out.",
+    "ko": "해결하는 동안 양해 부탁드립니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0174",
+    "text": "I missed your email earlier, my apologies.",
+    "ko": "이메일을 늦게 확인했습니다, 죄송합니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0175",
+    "text": "Thank you so much for your help on this.",
+    "ko": "이 건에 도움주셔서 정말 감사합니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0176",
+    "text": "I really appreciate your patience.",
+    "ko": "양해해 주셔서 정말 감사합니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0177",
+    "text": "Thanks again for your continued support.",
+    "ko": "지속적인 지원에 다시 한번 감사드립니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0178",
+    "text": "I will get back to you by tomorrow morning.",
+    "ko": "내일 오전까지 답변드리겠습니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0179",
+    "text": "I will follow up with more details shortly.",
+    "ko": "곧 더 자세한 내용으로 다시 연락드리겠습니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0180",
+    "text": "Please feel free to reach out with any questions.",
+    "ko": "궁금한 점이 있으시면 편하게 연락 주세요.",
+    "category": "email"
+  },
+  {
+    "id": "en-0181",
+    "text": "Looking forward to hearing from you soon.",
+    "ko": "빠른 답변 기다리고 있겠습니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0182",
+    "text": "Thank you for your time and consideration.",
+    "ko": "시간 내어 검토해 주셔서 감사합니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0183",
+    "text": "Have a great rest of your week.",
+    "ko": "남은 한 주도 잘 보내세요.",
+    "category": "email"
+  },
+  {
+    "id": "en-0184",
+    "text": "I will keep you posted on any updates.",
+    "ko": "업데이트 사항이 있으면 계속 알려드리겠습니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0185",
+    "text": "Please do not hesitate to contact me directly.",
+    "ko": "주저 마시고 저에게 직접 연락 주세요.",
+    "category": "email"
+  },
+  {
+    "id": "en-0186",
+    "text": "Thanks in advance for your cooperation.",
+    "ko": "협조해 주실 것에 미리 감사드립니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0187",
+    "text": "I look forward to working with you.",
+    "ko": "함께 일하게 되어 기대됩니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0188",
+    "text": "Best regards and have a wonderful day.",
+    "ko": "좋은 하루 보내시기 바랍니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0189",
+    "text": "Please let me know if anything is unclear.",
+    "ko": "불명확한 부분이 있으면 알려주세요.",
+    "category": "email"
+  },
+  {
+    "id": "en-0190",
+    "text": "I will await your response at your convenience.",
+    "ko": "편하실 때 답변 기다리겠습니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0191",
+    "text": "Thank you once again for your understanding.",
+    "ko": "이해해 주셔서 다시 한번 감사드립니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0192",
+    "text": "I hope we can find a solution together.",
+    "ko": "함께 해결책을 찾을 수 있기를 바랍니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0193",
+    "text": "Please reply all so everyone stays informed.",
+    "ko": "모두가 알 수 있도록 전체 답장 부탁드립니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0194",
+    "text": "I have copied my colleague Sarah on this email.",
+    "ko": "동료 Sarah를 이 이메일에 참조로 추가했습니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0195",
+    "text": "Adding Mr. Tanaka to the loop for visibility.",
+    "ko": "공유 차원에서 Tanaka 님을 참조에 추가합니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0196",
+    "text": "Please see my responses inline below.",
+    "ko": "아래 본문에 답변을 달아두었으니 확인 부탁드립니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0197",
+    "text": "I will be out of office until next Monday.",
+    "ko": "다음 주 월요일까지 부재중입니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0198",
+    "text": "For urgent matters, please contact my colleague.",
+    "ko": "급한 용무는 제 동료에게 연락 부탁드립니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0199",
+    "text": "Let me loop in our finance team on this.",
+    "ko": "이 건은 저희 재무팀도 참조에 넣겠습니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0200",
+    "text": "Please disregard my previous email below.",
+    "ko": "아래 이전 이메일은 무시해 주시기 바랍니다.",
+    "category": "email"
+  },
+  {
+    "id": "en-0201",
+    "text": "Our initial offer is forty dollars per unit.",
+    "ko": "저희의 첫 제시 가격은 단위당 40달러입니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0202",
+    "text": "Could you give us a better price on this order?",
+    "ko": "이번 주문에 대해 더 나은 가격을 제시해 주실 수 있나요?",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0203",
+    "text": "We were hoping for a ten percent discount.",
+    "ko": "저희는 10퍼센트 할인을 기대하고 있었습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0204",
+    "text": "That price is a bit higher than our budget.",
+    "ko": "그 가격은 저희 예산보다 다소 높습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0205",
+    "text": "Can you match our competitor's quotation?",
+    "ko": "저희 경쟁사 견적에 맞춰 주실 수 있나요?",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0206",
+    "text": "We can offer thirty-eight dollars if you order monthly.",
+    "ko": "월 단위로 주문하시면 38달러에 제공해 드릴 수 있습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0207",
+    "text": "Let me counter with thirty-five dollars per piece.",
+    "ko": "개당 35달러로 역제안 드리겠습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0208",
+    "text": "Would you consider meeting us in the middle?",
+    "ko": "중간 지점에서 합의하시는 것을 고려해 주시겠어요?",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0209",
+    "text": "Our standard payment terms are net thirty days.",
+    "ko": "저희의 표준 결제 조건은 순 30일입니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0210",
+    "text": "Could we extend the payment terms to sixty days?",
+    "ko": "결제 조건을 60일로 연장할 수 있을까요?",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0211",
+    "text": "We require a thirty percent deposit upfront.",
+    "ko": "저희는 선금으로 30퍼센트 보증금을 요구합니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0212",
+    "text": "Can we pay by letter of credit at sight?",
+    "ko": "일람불 신용장으로 결제할 수 있을까요?",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0213",
+    "text": "The minimum order quantity is one thousand units.",
+    "ko": "최소 주문 수량은 1000단위입니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0214",
+    "text": "Could you reduce the MOQ for our trial order?",
+    "ko": "저희 시험 주문에 대해 MOQ를 줄여 주실 수 있나요?",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0215",
+    "text": "Our lead time is typically four to six weeks.",
+    "ko": "저희 납기는 일반적으로 4주에서 6주입니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0216",
+    "text": "We need delivery completed by the end of June.",
+    "ko": "저희는 6월 말까지 납품 완료가 필요합니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0217",
+    "text": "Is there any way to expedite the shipment?",
+    "ko": "선적을 앞당길 방법이 있을까요?",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0218",
+    "text": "If you increase the volume, we can lower the price.",
+    "ko": "물량을 늘려 주시면 가격을 낮춰 드릴 수 있습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0219",
+    "text": "If you pay in advance, we can offer five percent off.",
+    "ko": "선결제 해 주시면 5퍼센트 할인을 제공해 드릴 수 있습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0220",
+    "text": "If we sign a yearly contract, what discount can you offer?",
+    "ko": "연간 계약을 체결하면 어떤 할인을 제공해 주실 수 있나요?",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0221",
+    "text": "We can agree to that, provided you cover shipping costs.",
+    "ko": "운송비를 부담해 주신다면 그 조건에 동의할 수 있습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0222",
+    "text": "I'm afraid we can't go any lower than that.",
+    "ko": "죄송하지만 그 이하로는 내려갈 수 없습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0223",
+    "text": "Unfortunately, that doesn't work for us.",
+    "ko": "안타깝게도 그 조건은 저희에게 맞지 않습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0224",
+    "text": "I appreciate the offer, but we'll have to pass.",
+    "ko": "제안은 감사하지만 이번에는 거절해야 할 것 같습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0225",
+    "text": "That's outside the scope of our authority.",
+    "ko": "그 사안은 저희의 권한 범위를 벗어납니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0226",
+    "text": "We'd need approval from headquarters first.",
+    "ko": "먼저 본사의 승인을 받아야 합니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0227",
+    "text": "How about splitting the difference at thirty-seven dollars?",
+    "ko": "차이를 나눠서 37달러에 합의하는 것은 어떠신가요?",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0228",
+    "text": "Could we compromise on a phased delivery schedule?",
+    "ko": "단계별 납품 일정으로 타협할 수 있을까요?",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0229",
+    "text": "What if we increase the order to two thousand units?",
+    "ko": "주문을 2000단위로 늘리면 어떨까요?",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0230",
+    "text": "Let's find a solution that works for both sides.",
+    "ko": "양측 모두에게 맞는 해결책을 찾아 봅시다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0231",
+    "text": "We have a deal, then.",
+    "ko": "그럼 합의된 거네요.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0232",
+    "text": "I think we have an agreement.",
+    "ko": "합의에 도달한 것 같습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0233",
+    "text": "Let's put this in writing as soon as possible.",
+    "ko": "가능한 한 빨리 서면으로 작성합시다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0234",
+    "text": "I'll send the contract draft by tomorrow morning.",
+    "ko": "내일 오전까지 계약서 초안을 보내 드리겠습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0235",
+    "text": "Shall we take a short break to discuss internally?",
+    "ko": "내부적으로 논의할 수 있도록 잠시 휴식을 가질까요?",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0236",
+    "text": "Can we revisit this issue after lunch?",
+    "ko": "이 사안을 점심 후에 다시 논의할 수 있을까요?",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0237",
+    "text": "I'd like to consult my team before answering.",
+    "ko": "답변 드리기 전에 저희 팀과 상의하고 싶습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0238",
+    "text": "Let me get back to you tomorrow with our position.",
+    "ko": "내일 저희 입장을 알려드리겠습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0239",
+    "text": "Could we schedule another meeting next week?",
+    "ko": "다음 주에 다른 미팅을 잡을 수 있을까요?",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0240",
+    "text": "Our quoted price includes packaging and inland transport.",
+    "ko": "저희 견적가에는 포장 및 내륙 운송비가 포함되어 있습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0241",
+    "text": "Does that price include shipping and insurance?",
+    "ko": "그 가격에 운송비와 보험료가 포함되어 있나요?",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0242",
+    "text": "We prefer FOB Busan terms for this shipment.",
+    "ko": "이번 선적은 FOB 부산 조건을 선호합니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0243",
+    "text": "Can we negotiate the warranty period?",
+    "ko": "보증 기간에 대해 협상할 수 있을까요?",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0244",
+    "text": "We'd like to extend the warranty to two years.",
+    "ko": "보증 기간을 2년으로 연장하고 싶습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0245",
+    "text": "What's your best price for ten thousand units?",
+    "ko": "1만 단위에 대한 최저가는 얼마인가요?",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0246",
+    "text": "Honestly, that's our rock-bottom price for this order.",
+    "ko": "솔직히 그것이 이번 주문에 대한 저희의 최저가입니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0247",
+    "text": "We've already trimmed our margins as much as possible.",
+    "ko": "저희는 이미 마진을 최대한 줄였습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0248",
+    "text": "Raw material costs have risen significantly this year.",
+    "ko": "올해 원자재 비용이 크게 상승했습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0249",
+    "text": "We can absorb part of the cost increase.",
+    "ko": "비용 인상의 일부를 저희가 흡수할 수 있습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0250",
+    "text": "Could you share that cost burden with us?",
+    "ko": "그 비용 부담을 저희와 분담해 주실 수 있을까요?",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0251",
+    "text": "We're looking for a long-term partnership, not a one-off deal.",
+    "ko": "저희는 일회성 거래가 아닌 장기 파트너십을 찾고 있습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0252",
+    "text": "We value our long-term relationship with your company.",
+    "ko": "귀사와의 장기적인 관계를 소중히 여기고 있습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0253",
+    "text": "Volume discounts kick in at five thousand units.",
+    "ko": "물량 할인은 5000단위부터 적용됩니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0254",
+    "text": "Could you waive the setup fee for new customers?",
+    "ko": "신규 고객을 위해 셋업 비용을 면제해 주실 수 있을까요?",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0255",
+    "text": "We can throw in free samples with the order.",
+    "ko": "주문에 무료 샘플을 추가해 드릴 수 있습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0256",
+    "text": "What are your terms for late delivery penalties?",
+    "ko": "납기 지연 위약금에 대한 조건은 어떻게 되나요?",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0257",
+    "text": "We propose a one percent penalty per week of delay.",
+    "ko": "지연 주당 1퍼센트의 위약금을 제안합니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0258",
+    "text": "Let me make sure I understand your position correctly.",
+    "ko": "귀사의 입장을 제가 정확히 이해했는지 확인해 보겠습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0259",
+    "text": "Could you clarify what you mean by quality assurance?",
+    "ko": "품질 보증이라는 말씀이 무슨 의미인지 명확히 해 주시겠어요?",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0260",
+    "text": "We need exclusive distribution rights in our region.",
+    "ko": "저희 지역에서의 독점 유통권이 필요합니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0261",
+    "text": "Exclusivity would require a minimum annual purchase commitment.",
+    "ko": "독점권을 위해서는 최소 연간 구매 약정이 필요합니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0262",
+    "text": "Can we lock in this price for twelve months?",
+    "ko": "이 가격을 12개월간 고정할 수 있을까요?",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0263",
+    "text": "Prices are subject to change with thirty days' notice.",
+    "ko": "가격은 30일 전 통지로 변경될 수 있습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0264",
+    "text": "We need that price guaranteed in writing.",
+    "ko": "그 가격을 서면으로 보장 받고 싶습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0265",
+    "text": "Let's set this aside and come back to it later.",
+    "ko": "이 사안은 잠시 미뤄 두고 나중에 다시 논의합시다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0266",
+    "text": "We're not far apart on this issue.",
+    "ko": "이 사안에 대해서는 큰 차이가 없습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0267",
+    "text": "I think we're close to finding common ground.",
+    "ko": "공통점을 찾는 데 가까워진 것 같습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0268",
+    "text": "Where exactly are we apart on the numbers?",
+    "ko": "숫자상으로 정확히 어디에서 차이가 있나요?",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0269",
+    "text": "Let me walk you through our cost breakdown.",
+    "ko": "저희 원가 내역을 설명드리겠습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0270",
+    "text": "Our profit margin is already very thin.",
+    "ko": "저희 이익률은 이미 매우 낮습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0271",
+    "text": "I'm sorry, but that's a deal breaker for us.",
+    "ko": "죄송하지만 그것은 저희에게 거래 결렬 사유입니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0272",
+    "text": "We'd hate to lose this deal over a small gap.",
+    "ko": "작은 차이로 이 거래를 놓치고 싶지 않습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0273",
+    "text": "Let's not let this stand in the way of an agreement.",
+    "ko": "이것 때문에 합의가 무산되지 않도록 합시다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0274",
+    "text": "Could we trade flexibility on price for faster payment?",
+    "ko": "가격 유연성과 빠른 결제를 교환할 수 있을까요?",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0275",
+    "text": "We're willing to give a bit if you're willing to give a bit.",
+    "ko": "귀사가 양보해 주시면 저희도 양보할 의향이 있습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0276",
+    "text": "What would it take to close this deal today?",
+    "ko": "오늘 이 거래를 성사시키려면 무엇이 필요한가요?",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0277",
+    "text": "Our final offer is thirty-six dollars per unit.",
+    "ko": "저희의 최종 제안은 단위당 36달러입니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0278",
+    "text": "This is our best and final offer.",
+    "ko": "이것이 저희의 최선이자 최종 제안입니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0279",
+    "text": "We'll need to think it over and respond by Friday.",
+    "ko": "검토해 본 뒤 금요일까지 답변 드리겠습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0280",
+    "text": "Could you put that proposal in an email?",
+    "ko": "그 제안을 이메일로 보내 주실 수 있나요?",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0281",
+    "text": "Let me summarize what we've agreed on so far.",
+    "ko": "지금까지 합의한 내용을 정리해 보겠습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0282",
+    "text": "We've agreed on price, terms, and delivery schedule.",
+    "ko": "가격, 조건, 납품 일정에 대해 합의했습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0283",
+    "text": "The remaining issue is the quality inspection process.",
+    "ko": "남은 사안은 품질 검사 절차입니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0284",
+    "text": "We'll send a purchase order within three business days.",
+    "ko": "3영업일 이내에 발주서를 보내 드리겠습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0285",
+    "text": "Pleasure doing business with you.",
+    "ko": "함께 거래하게 되어 기쁩니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0286",
+    "text": "I look forward to a successful partnership.",
+    "ko": "성공적인 파트너십을 기대합니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0287",
+    "text": "Could we revisit the pricing discussion tomorrow morning?",
+    "ko": "내일 오전에 가격 논의를 다시 할 수 있을까요?",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0288",
+    "text": "Why don't we sleep on it and reconvene tomorrow?",
+    "ko": "하룻밤 생각해 보고 내일 다시 모이는 것은 어떨까요?",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0289",
+    "text": "Let's pause here and pick up after lunch.",
+    "ko": "여기서 잠시 멈추고 점심 후에 이어가시죠.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0290",
+    "text": "I need to run these numbers by my finance team.",
+    "ko": "이 숫자들을 저희 재무팀과 검토해야 합니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0291",
+    "text": "If you commit to a two-year contract, we'll absorb tooling costs.",
+    "ko": "2년 계약을 약속해 주시면 금형 비용을 저희가 부담하겠습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0292",
+    "text": "If we waive the deposit, payment must be net fifteen.",
+    "ko": "보증금을 면제할 경우 결제는 순 15일이어야 합니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0293",
+    "text": "We could accept your price if you guarantee exclusivity.",
+    "ko": "독점권을 보장해 주시면 귀사 가격을 수용할 수 있습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0294",
+    "text": "I'm not sure that's something we can commit to today.",
+    "ko": "그것은 오늘 약속드릴 수 있는 사안이 아닌 것 같습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0295",
+    "text": "That's a bit ambitious given our current capacity.",
+    "ko": "저희 현재 생산 능력을 고려하면 다소 무리한 요구입니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0296",
+    "text": "Could you be more flexible on the delivery date?",
+    "ko": "납기일에 대해 좀 더 유연하게 해 주실 수 있나요?",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0297",
+    "text": "We'd be happy to split the freight cost fifty-fifty.",
+    "ko": "운송비를 50대 50으로 분담하는 것에 동의합니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0298",
+    "text": "Let's table the warranty discussion for now.",
+    "ko": "보증 관련 논의는 일단 보류합시다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0299",
+    "text": "Once you sign, we'll start production immediately.",
+    "ko": "서명해 주시면 즉시 생산을 시작하겠습니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0300",
+    "text": "Thank you for the productive discussion today.",
+    "ko": "오늘 생산적인 논의에 감사드립니다.",
+    "category": "negotiation"
+  },
+  {
+    "id": "en-0301",
+    "text": "Good morning everyone, thank you for joining today's session.",
+    "ko": "여러분 좋은 아침입니다, 오늘 세션에 참여해 주셔서 감사합니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0302",
+    "text": "My name is John, and I lead the marketing team.",
+    "ko": "제 이름은 John이며, 마케팅 팀을 이끌고 있습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0303",
+    "text": "Today I'd like to walk you through our Q3 results.",
+    "ko": "오늘 저희 3분기 실적을 함께 살펴보겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0304",
+    "text": "This presentation will take approximately thirty minutes to complete.",
+    "ko": "이 발표는 완료까지 약 30분 정도 소요될 예정입니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0305",
+    "text": "I've divided my talk into four main sections today.",
+    "ko": "오늘 발표를 네 개의 주요 섹션으로 나누어 두었습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0306",
+    "text": "Please feel free to interrupt if you have any questions.",
+    "ko": "질문이 있으시면 언제든 편하게 끼어들어 주세요.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0307",
+    "text": "I'd appreciate it if you could hold questions until the end.",
+    "ko": "질문은 마지막까지 보류해 주시면 감사하겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0308",
+    "text": "Let me start by giving you a brief background.",
+    "ko": "간단한 배경 설명으로 시작하겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0309",
+    "text": "The main goal of today's presentation is straightforward.",
+    "ko": "오늘 발표의 주된 목표는 간단명료합니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0310",
+    "text": "Before we dive in, let me introduce my colleagues.",
+    "ko": "본격적으로 들어가기 전에 제 동료들을 소개해 드리겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0311",
+    "text": "I'll be covering three key topics in this session.",
+    "ko": "이 세션에서는 세 가지 핵심 주제를 다루겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0312",
+    "text": "Let's take a quick look at the agenda first.",
+    "ko": "먼저 안건을 간단히 살펴보겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0313",
+    "text": "By the end, you'll understand our new strategic direction.",
+    "ko": "끝날 때쯤이면 저희의 새로운 전략 방향을 이해하시게 될 겁니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0314",
+    "text": "Now, let's move on to the next slide.",
+    "ko": "이제 다음 슬라이드로 넘어가겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0315",
+    "text": "Moving on to the second part of the presentation.",
+    "ko": "발표의 두 번째 부분으로 넘어가겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0316",
+    "text": "If we turn to the next page, you'll see the details.",
+    "ko": "다음 페이지로 넘어가시면 자세한 내용을 보실 수 있습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0317",
+    "text": "This brings me to my next point.",
+    "ko": "이로써 다음 요점으로 이어집니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0318",
+    "text": "Let's now turn our attention to the financial overview.",
+    "ko": "이제 재무 개요로 주의를 돌려 보겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0319",
+    "text": "I'd like to switch gears and discuss our roadmap.",
+    "ko": "주제를 바꿔서 저희 로드맵에 대해 이야기해 보겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0320",
+    "text": "That covers the first section, so let's continue.",
+    "ko": "첫 번째 섹션은 여기까지이고, 계속 진행하겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0321",
+    "text": "Building on that, let me show you the next slide.",
+    "ko": "그 내용을 바탕으로 다음 슬라이드를 보여드리겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0322",
+    "text": "Let's skip ahead to the part about implementation.",
+    "ko": "구현에 관한 부분으로 건너뛰겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0323",
+    "text": "Going back to the previous slide for a moment.",
+    "ko": "잠시 이전 슬라이드로 돌아가 보겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0324",
+    "text": "Let me draw your attention to this chart on the right.",
+    "ko": "오른쪽에 있는 이 차트에 주목해 주시기 바랍니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0325",
+    "text": "As you can see, sales have grown steadily this year.",
+    "ko": "보시다시피, 올해 매출이 꾸준히 성장했습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0326",
+    "text": "The blue line represents revenue from domestic markets.",
+    "ko": "파란색 선은 국내 시장의 매출을 나타냅니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0327",
+    "text": "This graph shows our user growth over the past year.",
+    "ko": "이 그래프는 지난 1년간의 사용자 성장을 보여줍니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0328",
+    "text": "The numbers on the vertical axis indicate revenue in millions.",
+    "ko": "세로축의 숫자는 백만 단위 매출을 나타냅니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0329",
+    "text": "Notice the sharp increase in the third quarter.",
+    "ko": "3분기에 가파른 증가가 있었던 점에 주목해 주세요.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0330",
+    "text": "The data clearly shows a downward trend in costs.",
+    "ko": "데이터는 비용의 하락 추세를 명확히 보여줍니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0331",
+    "text": "If you look closely, you can see a steady recovery.",
+    "ko": "자세히 보시면 꾸준한 회복세를 확인하실 수 있습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0332",
+    "text": "These figures speak for themselves regarding our performance.",
+    "ko": "이 수치들은 저희 실적에 관해 그 자체로 말해 줍니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0333",
+    "text": "The pie chart breaks down our revenue by region.",
+    "ko": "원형 차트는 지역별 매출 구성을 보여줍니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0334",
+    "text": "Approximately forty percent of users are from Asia.",
+    "ko": "사용자의 약 40%가 아시아에서 옵니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0335",
+    "text": "Let me highlight the most important number on this slide.",
+    "ko": "이 슬라이드에서 가장 중요한 숫자를 강조해 드리겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0336",
+    "text": "The bars represent monthly active users for each segment.",
+    "ko": "막대는 각 세그먼트의 월간 활성 사용자를 나타냅니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0337",
+    "text": "This trend has continued for six consecutive quarters.",
+    "ko": "이 추세는 6개 분기 연속으로 이어지고 있습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0338",
+    "text": "I want to emphasize how critical this finding is.",
+    "ko": "이 발견이 얼마나 중요한지 강조하고 싶습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0339",
+    "text": "The key takeaway here is customer retention has improved.",
+    "ko": "여기서 핵심은 고객 유지율이 개선되었다는 점입니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0340",
+    "text": "What I really want you to remember is this number.",
+    "ko": "여러분이 정말 기억해 주셨으면 하는 것은 이 숫자입니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0341",
+    "text": "This is arguably the most significant insight today.",
+    "ko": "이것은 오늘 가장 의미 있는 통찰이라 할 수 있습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0342",
+    "text": "Let me repeat that point because it's so important.",
+    "ko": "너무 중요한 부분이니 다시 한번 말씀드리겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0343",
+    "text": "I cannot stress enough how vital this strategy is.",
+    "ko": "이 전략이 얼마나 중요한지 아무리 강조해도 지나치지 않습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0344",
+    "text": "The bottom line is we exceeded our annual targets.",
+    "ko": "결론은 저희가 연간 목표를 초과 달성했다는 것입니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0345",
+    "text": "Please pay close attention to the following three points.",
+    "ko": "다음 세 가지 요점을 주의 깊게 봐주시기 바랍니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0346",
+    "text": "It's worth noting that competition has intensified recently.",
+    "ko": "최근 경쟁이 심화되었다는 점은 주목할 만합니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0347",
+    "text": "I'd like to underline the importance of customer feedback.",
+    "ko": "고객 피드백의 중요성을 강조하고 싶습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0348",
+    "text": "This is the single most important slide in my deck.",
+    "ko": "이것이 제 자료에서 가장 중요한 한 장의 슬라이드입니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0349",
+    "text": "If you only remember one thing, remember this.",
+    "ko": "한 가지만 기억하신다면 바로 이것을 기억해 주세요.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0350",
+    "text": "Let's compare this year's results with last year's performance.",
+    "ko": "올해 결과를 작년 실적과 비교해 보겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0351",
+    "text": "Compared to our competitors, we are significantly ahead.",
+    "ko": "경쟁사 대비 저희는 상당히 앞서 있습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0352",
+    "text": "On the other hand, our European market has slowed down.",
+    "ko": "반면, 유럽 시장은 둔화되었습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0353",
+    "text": "In contrast to last quarter, conversion rates have doubled.",
+    "ko": "지난 분기와 대조적으로, 전환율이 두 배가 되었습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0354",
+    "text": "Both options have clear advantages and disadvantages.",
+    "ko": "두 옵션 모두 명확한 장단점이 있습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0355",
+    "text": "Similarly, our mobile users have grown by thirty percent.",
+    "ko": "비슷하게, 모바일 사용자도 30% 증가했습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0356",
+    "text": "While revenue increased, profit margins remained flat.",
+    "ko": "매출은 증가했지만, 이익률은 보합세를 유지했습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0357",
+    "text": "Unlike previous campaigns, this one targeted younger consumers.",
+    "ko": "이전 캠페인들과 달리, 이번 캠페인은 젊은 소비자를 겨냥했습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0358",
+    "text": "The results were better than we initially expected.",
+    "ko": "결과는 저희가 처음 예상했던 것보다 좋았습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0359",
+    "text": "As a result, we decided to expand into new markets.",
+    "ko": "그 결과, 저희는 신규 시장으로 확장하기로 결정했습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0360",
+    "text": "This led to a significant boost in customer satisfaction.",
+    "ko": "이것은 고객 만족도의 상당한 향상으로 이어졌습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0361",
+    "text": "Consequently, we revised our forecast for next year.",
+    "ko": "그 결과, 저희는 내년도 전망을 수정했습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0362",
+    "text": "The outcome demonstrates the effectiveness of our approach.",
+    "ko": "결과는 저희 접근 방식의 효과를 입증합니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0363",
+    "text": "These findings suggest we should invest more in R&D.",
+    "ko": "이 결과들은 저희가 R&D에 더 투자해야 함을 시사합니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0364",
+    "text": "Therefore, our recommendation is to proceed with phase two.",
+    "ko": "따라서 저희의 권고는 2단계로 진행하자는 것입니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0365",
+    "text": "The impact on our bottom line was substantial.",
+    "ko": "이것이 순이익에 미친 영향은 상당했습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0366",
+    "text": "This decision resulted in a twenty percent cost reduction.",
+    "ko": "이 결정은 20%의 비용 절감을 가져왔습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0367",
+    "text": "Now I'd like to open the floor for questions.",
+    "ko": "이제 질문을 받도록 하겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0368",
+    "text": "Does anyone have any questions before we wrap up?",
+    "ko": "마무리하기 전에 질문 있으신 분 계신가요?",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0369",
+    "text": "I'd be happy to take questions at this point.",
+    "ko": "이 시점에서 질문을 받겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0370",
+    "text": "Please raise your hand if you'd like to ask something.",
+    "ko": "질문하고 싶으시면 손을 들어 주세요.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0371",
+    "text": "That's a great question, thank you for asking.",
+    "ko": "정말 좋은 질문입니다, 질문해 주셔서 감사합니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0372",
+    "text": "Could you repeat the question, please?",
+    "ko": "질문을 다시 한번 말씀해 주시겠어요?",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0373",
+    "text": "Let me make sure I understand your question correctly.",
+    "ko": "질문을 정확히 이해했는지 확인해 보겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0374",
+    "text": "I'm afraid I don't have that data with me today.",
+    "ko": "죄송하지만 오늘 그 데이터는 가지고 있지 않습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0375",
+    "text": "I'll get back to you on that after the meeting.",
+    "ko": "그 부분은 회의 후에 다시 알려드리겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0376",
+    "text": "That's outside the scope of today's presentation.",
+    "ko": "그 부분은 오늘 발표의 범위를 벗어납니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0377",
+    "text": "Let me park that question and come back to it.",
+    "ko": "그 질문은 잠시 보류하고 다시 다루겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0378",
+    "text": "I'd prefer to address that question offline if possible.",
+    "ko": "가능하다면 그 질문은 따로 다루는 것이 좋겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0379",
+    "text": "Does that answer your question fully?",
+    "ko": "질문에 충분히 답변이 되었나요?",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0380",
+    "text": "I'll follow up with detailed numbers via email.",
+    "ko": "자세한 수치는 이메일로 후속 조치하겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0381",
+    "text": "Let me defer that to my colleague who knows better.",
+    "ko": "그 부분은 더 잘 아는 제 동료에게 미루겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0382",
+    "text": "We can take this discussion offline after the session.",
+    "ko": "이 논의는 세션 후에 따로 이어가도록 하겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0383",
+    "text": "Any other questions or comments from the audience?",
+    "ko": "청중 분들 중 다른 질문이나 의견 있으신가요?",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0384",
+    "text": "If there are no more questions, let's move on.",
+    "ko": "더 이상 질문이 없으시면 다음으로 넘어가겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0385",
+    "text": "Let me summarize the key points before we conclude.",
+    "ko": "마치기 전에 핵심 사항을 요약해 드리겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0386",
+    "text": "To wrap up, we covered three main areas today.",
+    "ko": "마무리하자면, 오늘 세 가지 주요 영역을 다뤘습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0387",
+    "text": "In conclusion, our strategy is delivering strong results.",
+    "ko": "결론적으로, 저희 전략은 강력한 성과를 내고 있습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0388",
+    "text": "That brings us to the end of my presentation.",
+    "ko": "이것으로 제 발표의 끝에 다다랐습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0389",
+    "text": "Thank you so much for your time and attention today.",
+    "ko": "오늘 시간과 관심을 가져주셔서 정말 감사합니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0390",
+    "text": "I really appreciate you all being here this morning.",
+    "ko": "오늘 아침 여러분 모두 와 주셔서 정말 감사합니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0391",
+    "text": "Please feel free to reach out via email afterwards.",
+    "ko": "끝나고 이메일로 편하게 연락 주시기 바랍니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0392",
+    "text": "I hope you found this presentation informative and useful.",
+    "ko": "이 발표가 유익하고 도움이 되었기를 바랍니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0393",
+    "text": "I'll send the slides to everyone after the meeting.",
+    "ko": "회의 후에 모든 분께 슬라이드를 보내드리겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0394",
+    "text": "Once again, thank you all for your kind attention.",
+    "ko": "다시 한번 여러분의 경청에 감사드립니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0395",
+    "text": "Looking forward to your feedback and next steps.",
+    "ko": "여러분의 피드백과 다음 단계를 기대하겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0396",
+    "text": "Let me leave you with one final thought to consider.",
+    "ko": "고민해 보실 마지막 한 가지 생각을 남기고 마치겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0397",
+    "text": "Our next steps will be outlined in the follow-up email.",
+    "ko": "다음 단계는 후속 이메일에서 안내해 드리겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0398",
+    "text": "I'm available afterwards if you'd like to chat further.",
+    "ko": "더 이야기 나누고 싶으시면 끝나고 자리에 있겠습니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0399",
+    "text": "Thanks again, and have a wonderful rest of your day.",
+    "ko": "다시 한번 감사드리며, 남은 하루 멋지게 보내세요.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0400",
+    "text": "That concludes my talk, thank you very much everyone.",
+    "ko": "이것으로 제 발표를 마치겠습니다, 모두 정말 감사합니다.",
+    "category": "presentation"
+  },
+  {
+    "id": "en-0401",
+    "text": "Nice to finally meet you in person.",
+    "ko": "직접 만나뵙게 되어 정말 반갑습니다.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0402",
+    "text": "I've heard a lot about you from David.",
+    "ko": "데이비드에게 말씀 많이 들었습니다.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0403",
+    "text": "How long have you been with the company?",
+    "ko": "회사에 다니신 지 얼마나 되셨어요?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0404",
+    "text": "Which team are you working with these days?",
+    "ko": "요즘 어느 팀에서 일하고 계세요?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0405",
+    "text": "I'm based in our Seoul office.",
+    "ko": "저는 서울 사무소에서 근무하고 있습니다.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0406",
+    "text": "Please call me Min, it's easier to remember.",
+    "ko": "그냥 민이라고 불러주세요, 기억하기 쉬우실 거예요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0407",
+    "text": "Here's my card, let's stay in touch.",
+    "ko": "제 명함입니다, 앞으로 연락하며 지내요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0408",
+    "text": "What brought you into this industry?",
+    "ko": "어떻게 이 업계에 들어오시게 됐어요?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0409",
+    "text": "I'm a big fan of your team's recent work.",
+    "ko": "최근 팀에서 하신 작업 정말 인상 깊게 봤어요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0410",
+    "text": "Have we met somewhere before? You look familiar.",
+    "ko": "혹시 어디선가 뵌 적 있나요? 낯이 익으세요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0411",
+    "text": "The weather has been crazy lately, hasn't it?",
+    "ko": "요즘 날씨가 정말 변덕스럽죠?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0412",
+    "text": "I can't believe how humid it is today.",
+    "ko": "오늘 정말 습하네요, 믿기지 않을 정도예요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0413",
+    "text": "It finally feels like spring is here.",
+    "ko": "드디어 봄이 온 것 같네요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0414",
+    "text": "Traffic was a nightmare this morning.",
+    "ko": "오늘 아침 출근길 교통이 정말 끔찍했어요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0415",
+    "text": "I took the subway to avoid the rush hour.",
+    "ko": "출퇴근 시간을 피하려고 지하철을 탔어요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0416",
+    "text": "How was your flight in?",
+    "ko": "오시는 비행은 어떠셨어요?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0417",
+    "text": "Is this your first time visiting Seoul?",
+    "ko": "서울 방문은 처음이세요?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0418",
+    "text": "The jet lag really hit me yesterday.",
+    "ko": "어제 시차 피로가 정말 심하게 왔어요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0419",
+    "text": "I'd recommend visiting the palace if you have time.",
+    "ko": "시간 되시면 궁궐에 한번 가보시는 걸 추천드려요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0420",
+    "text": "How are you finding the city so far?",
+    "ko": "지금까지 도시는 어떠세요?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0421",
+    "text": "Make sure you try Korean barbecue while you're here.",
+    "ko": "오신 김에 한국식 바비큐는 꼭 드셔보세요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0422",
+    "text": "The cherry blossoms should be in full bloom soon.",
+    "ko": "곧 벚꽃이 만개할 거예요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0423",
+    "text": "Have you tried the new cafe downstairs?",
+    "ko": "아래층에 새로 생긴 카페 가보셨어요?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0424",
+    "text": "Would you like to grab lunch together?",
+    "ko": "같이 점심 드실래요?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0425",
+    "text": "Any recommendations for a good restaurant nearby?",
+    "ko": "근처에 괜찮은 식당 추천해 주실 만한 곳 있나요?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0426",
+    "text": "I usually skip lunch when things get busy.",
+    "ko": "바쁠 땐 보통 점심을 거르는 편이에요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0427",
+    "text": "Do you have any food allergies I should know about?",
+    "ko": "혹시 알아둬야 할 음식 알레르기가 있으신가요?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0428",
+    "text": "How do you feel about Korean food?",
+    "ko": "한식은 어떠세요, 입에 맞으세요?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0429",
+    "text": "We should book a table in advance.",
+    "ko": "미리 자리를 예약하는 게 좋겠어요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0430",
+    "text": "The coffee here is surprisingly good.",
+    "ko": "여기 커피가 의외로 정말 맛있어요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0431",
+    "text": "Let's catch up over dinner sometime next week.",
+    "ko": "다음 주에 저녁 한번 같이 하면서 얘기해요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0432",
+    "text": "I know a great spot near the office.",
+    "ko": "사무실 근처에 정말 괜찮은 곳을 알고 있어요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0433",
+    "text": "Would you prefer something light or a full meal?",
+    "ko": "가벼운 거 드시는 게 좋으세요, 든든한 게 좋으세요?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0434",
+    "text": "My treat this time, you got it last time.",
+    "ko": "이번엔 제가 살게요, 지난번에 사주셨잖아요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0435",
+    "text": "Any plans for the weekend?",
+    "ko": "주말에 특별한 계획 있으세요?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0436",
+    "text": "How was your weekend, anything fun?",
+    "ko": "주말 어떻게 보내셨어요, 재밌는 일 있었어요?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0437",
+    "text": "I just stayed home and caught up on sleep.",
+    "ko": "그냥 집에서 밀린 잠 좀 잤어요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0438",
+    "text": "We took the kids hiking on Saturday.",
+    "ko": "토요일에 아이들 데리고 등산 다녀왔어요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0439",
+    "text": "Do you have any hobbies outside of work?",
+    "ko": "일 외에 따로 취미가 있으세요?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0440",
+    "text": "I've recently gotten into tennis.",
+    "ko": "최근에 테니스에 푹 빠졌어요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0441",
+    "text": "I try to go to the gym a few times a week.",
+    "ko": "일주일에 몇 번씩 헬스장에 가려고 해요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0442",
+    "text": "Reading is how I unwind after work.",
+    "ko": "퇴근 후엔 책을 읽으면서 긴장을 풀어요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0443",
+    "text": "Are you taking any time off this summer?",
+    "ko": "이번 여름에 휴가 계획 있으세요?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0444",
+    "text": "I'm planning a short trip to Jeju Island.",
+    "ko": "제주도로 짧게 여행을 다녀오려고요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0445",
+    "text": "I just got back from a week in Japan.",
+    "ko": "일주일 동안 일본 다녀와서 막 돌아왔어요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0446",
+    "text": "How was your vacation? You look refreshed.",
+    "ko": "휴가 어떠셨어요? 한결 가벼워 보이시네요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0447",
+    "text": "I really needed that break.",
+    "ko": "그 휴가가 정말 필요했어요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0448",
+    "text": "Do you watch any sports?",
+    "ko": "스포츠 즐겨 보시는 편이세요?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0449",
+    "text": "How are things going on your side?",
+    "ko": "그쪽은 요즘 일이 어떻게 돌아가고 있어요?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0450",
+    "text": "Things have been pretty hectic lately.",
+    "ko": "요즘 정신없이 바쁘게 지내고 있어요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0451",
+    "text": "We just wrapped up a big launch last week.",
+    "ko": "지난주에 큰 런칭을 막 마무리했어요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0452",
+    "text": "Did you see the news about the merger?",
+    "ko": "그 합병 관련 뉴스 보셨어요?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0453",
+    "text": "The whole industry is changing so fast right now.",
+    "ko": "요즘 업계 전체가 정말 빠르게 변하고 있죠.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0454",
+    "text": "How is the new office treating you?",
+    "ko": "새 사무실은 마음에 드세요?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0455",
+    "text": "I heard you're working on something exciting.",
+    "ko": "재미있는 프로젝트를 진행 중이라고 들었어요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0456",
+    "text": "Our team has been growing really quickly.",
+    "ko": "저희 팀이 정말 빠르게 커지고 있어요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0457",
+    "text": "Have you been keeping busy?",
+    "ko": "요즘 바쁘게 지내세요?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0458",
+    "text": "It's been a tough quarter, honestly.",
+    "ko": "솔직히 이번 분기는 좀 힘들었어요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0459",
+    "text": "How is the market looking from your perspective?",
+    "ko": "그쪽에서 보시기에 시장 분위기는 어떤가요?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0460",
+    "text": "Congrats on the promotion, by the way.",
+    "ko": "참, 승진 축하드려요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0461",
+    "text": "I saw your post on LinkedIn the other day.",
+    "ko": "며칠 전에 링크드인 글 봤어요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0462",
+    "text": "Are you still based in the same office?",
+    "ko": "여전히 같은 사무실에서 근무하세요?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0463",
+    "text": "That's a really impressive achievement.",
+    "ko": "정말 대단한 성과네요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0464",
+    "text": "I love what you've done with the presentation.",
+    "ko": "발표 자료 정말 잘 만드셨더라고요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0465",
+    "text": "You always seem to handle pressure so well.",
+    "ko": "항상 압박감 속에서도 잘 해내시는 것 같아요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0466",
+    "text": "I completely agree with you on that.",
+    "ko": "그 부분에 대해선 전적으로 동감합니다.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0467",
+    "text": "That's a great point, I hadn't thought of that.",
+    "ko": "정말 좋은 지적이세요, 저는 미처 생각 못 했네요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0468",
+    "text": "I know exactly what you mean.",
+    "ko": "무슨 말씀이신지 정확히 알겠어요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0469",
+    "text": "That sounds really challenging, how are you holding up?",
+    "ko": "정말 쉽지 않으시겠어요, 어떻게 버티고 계세요?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0470",
+    "text": "I can imagine how stressful that must be.",
+    "ko": "얼마나 스트레스 받으실지 짐작이 가요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0471",
+    "text": "Hang in there, things will get better.",
+    "ko": "조금만 더 힘내세요, 곧 나아질 거예요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0472",
+    "text": "You really deserve the recognition.",
+    "ko": "이번 인정받으신 거 충분히 그러실 만해요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0473",
+    "text": "That's hilarious, you should write a book.",
+    "ko": "정말 웃기네요, 책 한 권 쓰셔도 되겠어요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0474",
+    "text": "Your English has really improved.",
+    "ko": "영어 실력이 정말 많이 느셨네요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0475",
+    "text": "Tell me more about that, it sounds interesting.",
+    "ko": "더 자세히 들려주세요, 흥미롭네요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0476",
+    "text": "That's so true, I've felt the same way.",
+    "ko": "정말 맞는 말씀이에요, 저도 똑같이 느꼈어요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0477",
+    "text": "It was really nice catching up with you.",
+    "ko": "오랜만에 얘기 나눠서 정말 좋았어요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0478",
+    "text": "We should do this again sometime.",
+    "ko": "조만간 또 이렇게 만나요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0479",
+    "text": "Let me know when you're back in town.",
+    "ko": "다시 이 도시에 오시면 알려주세요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0480",
+    "text": "I'll send you a message later this week.",
+    "ko": "이번 주 안에 메시지 드릴게요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0481",
+    "text": "Have a safe trip back home.",
+    "ko": "안전하게 잘 돌아가세요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0482",
+    "text": "Say hi to the team for me.",
+    "ko": "팀원분들께 안부 전해주세요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0483",
+    "text": "Let's grab coffee next time you're in town.",
+    "ko": "다음에 오실 때 커피 한잔해요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0484",
+    "text": "Thanks for taking the time to chat.",
+    "ko": "시간 내서 얘기 나눠주셔서 감사해요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0485",
+    "text": "I hope our paths cross again soon.",
+    "ko": "조만간 다시 뵐 수 있길 바라요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0486",
+    "text": "Take care and have a great weekend.",
+    "ko": "잘 지내시고 즐거운 주말 보내세요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0487",
+    "text": "Feel free to reach out anytime.",
+    "ko": "언제든 편하게 연락 주세요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0488",
+    "text": "Let's keep in touch over email.",
+    "ko": "이메일로 계속 연락 주고받아요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0489",
+    "text": "It was a pleasure meeting you.",
+    "ko": "만나뵙게 되어 즐거웠습니다.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0490",
+    "text": "Drop by our office anytime you're nearby.",
+    "ko": "근처 오시면 언제든 사무실에 들러 주세요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0491",
+    "text": "How's your morning going so far?",
+    "ko": "오늘 아침은 어떻게 보내고 계세요?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0492",
+    "text": "I haven't seen you in a while, how are you?",
+    "ko": "오랜만에 뵙네요, 어떻게 지내셨어요?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0493",
+    "text": "Mind if I join you?",
+    "ko": "여기 같이 앉아도 될까요?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0494",
+    "text": "Are you heading to the conference next month?",
+    "ko": "다음 달 컨퍼런스 가시나요?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0495",
+    "text": "Did you catch the game last night?",
+    "ko": "어젯밤 경기 보셨어요?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0496",
+    "text": "I love your shoes, where did you get them?",
+    "ko": "신발 정말 예쁘네요, 어디서 사셨어요?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0497",
+    "text": "How's the family doing these days?",
+    "ko": "요즘 가족분들은 다들 잘 지내시죠?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0498",
+    "text": "You must be exhausted after that long meeting.",
+    "ko": "그렇게 긴 회의 끝나고 정말 피곤하시겠어요.",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0499",
+    "text": "Can you believe it's already Friday?",
+    "ko": "벌써 금요일이라니 믿어지세요?",
+    "category": "smalltalk"
+  },
+  {
+    "id": "en-0500",
+    "text": "Looking forward to seeing you at the next event.",
+    "ko": "다음 행사에서 뵙기를 기대하고 있겠습니다.",
+    "category": "smalltalk"
+  }
+]
